@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WanderFrame | Aesthetic Image Gallery</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Background Glow Shapes -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+
+    <!-- Main Gallery Section -->
+    <section class="gallery-section">
+        <div class="gallery-header">
+            <h1>WanderFrame</h1>
+            <p>Aesthetic Travel & Nature Gallery</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="beach">Beach</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="mountains">Mountains</button>
+            <button class="filter-btn" data-filter="city">City</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+
+            <div class="gallery-item" data-category="beach">
+                <img src="images/img1.jpg" alt="Ocean Boardwalk">
+                <div class="overlay">
+                    <h3>Ocean Boardwalk</h3>
+                    <p>A peaceful tropical walkway beside crystal blue waters.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/img2.jpg" alt="Scenic Escape">
+                <div class="overlay">
+                    <h3>Scenic Escape</h3>
+                    <p>A calm destination framed by open skies and soothing views.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="beach">
+                <img src="images/img3.jpg" alt="Sunset Pier">
+                <div class="overlay">
+                    <h3>Sunset Pier</h3>
+                    <p>Golden evening lights stretching beautifully over the sea.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="mountains">
+                <img src="images/img4.jpg" alt="Autumn Fuji">
+                <div class="overlay">
+                    <h3>Autumn Fuji</h3>
+                    <p>Snow-capped serenity framed by vibrant autumn leaves.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city">
+                <img src="images/img5.jpg" alt="Harbor Streets">
+                <div class="overlay">
+                    <h3>Harbor Streets</h3>
+                    <p>Colorful seaside architecture and a dreamy waterfront view.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="beach">
+                <img src="images/img6.jpg" alt="Golden Coast">
+                <div class="overlay">
+                    <h3>Golden Coast</h3>
+                    <p>Soft sunrise tones washing over dramatic sea cliffs.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/img7.jpg" alt="Emerald Falls">
+                <div class="overlay">
+                    <h3>Emerald Falls</h3>
+                    <p>A breathtaking waterfall flowing through lush green landscapes.</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="images/img8.jpg" alt="Misty Waterfall">
+                <div class="overlay">
+                    <h3>Misty Waterfall</h3>
+                    <p>A serene cascade surrounded by fresh valleys and open skies.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn" id="closeBtn">&times;</span>
+
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <img id="lightbox-img" src="" alt="Preview Image">
+
+        <div class="lightbox-caption">
+            <h3 id="lightbox-title"></h3>
+            <p id="lightbox-text"></p>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
